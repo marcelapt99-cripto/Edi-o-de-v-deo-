@@ -29,3 +29,4 @@
 
 ## Post feed vale-cílios (2026-12-01)
 - Inspirado em post de frase (outro perfil); refeito com identidade dela, "panela" -> "blusinha". 1080x1350, só texto, Playfair marrom/dourado, olhinho desenhado.
+- CTA pequena adicionada: 'Manda pro seu amigo secreto 😉' (dourado, Montserrat 30).
