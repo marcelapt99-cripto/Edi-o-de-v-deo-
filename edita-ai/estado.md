@@ -26,3 +26,6 @@
 - Story 2: ela apontou que a foto é manutenção em andamento; frase precisa mudar. Opções enviadas (1 recomendada: "Repondo os fiozinhos… pra ninguém chegar capenga no Natal"). Escolhida a 1; story 2 refeito. Sequência de 5 stories completa.
 - Story 2: ela pediu menos edição -> texto simples sem fundo, off-white com sombra leve, embaixo sobre luva/cabelo; sem som; só zoom lento.
 - APROVADO ('amei!!'). Preferência: fotos/vídeos de bastidor e procedimento = pouca edição, texto simples sem fundo, longe do trabalho. Sequência de 5 stories finalizada.
+
+## Post feed vale-cílios (2026-12-01)
+- Inspirado em post de frase (outro perfil); refeito com identidade dela, "panela" -> "blusinha". 1080x1350, só texto, Playfair marrom/dourado, olhinho desenhado.
