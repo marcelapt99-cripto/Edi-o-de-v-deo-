@@ -31,3 +31,4 @@
 - Inspirado em post de frase (outro perfil); refeito com identidade dela, "panela" -> "blusinha". 1080x1350, só texto, Playfair marrom/dourado, olhinho desenhado.
 - CTA pequena adicionada: 'Manda pro seu amigo secreto 😉' (dourado, Montserrat 30).
 - CTA trocada para 'Manda pro grupo do amigo secreto 😉' (ela notou que a pessoa não sabe quem é o amigo secreto).
+- CTA final (ideia dela): 'Já manda pro seu grupinho 😉'.

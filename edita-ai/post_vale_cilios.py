@@ -18,7 +18,7 @@ c(845, 'mas um cílios… ahh,', f3, MARROM)
 c(920, 'um cílios maravilhoso', f3, MARROM)
 c(1030, 'nunca é demais!', pf(700, True, 92), DOURADO)
 olho(d, W / 2, 1105, 60, 1.0, w=5)
-fc = ms(600, 30); tc = 'Manda pro grupo do amigo secreto'; em = emoji('😉', 36)
+fc = ms(600, 30); tc = 'Já manda pro seu grupinho'; em = emoji('😉', 36)
 wc = d.textlength(tc, font=fc); x = W / 2 - (wc + 48) / 2
 d.text((x, 1200), tc, font=fc, fill=DOURADO, anchor='lm'); im.alpha_composite(em, (int(x + wc + 12), 1200 - em.height // 2))
 c(1262, '@materencelash', ms(500, 26), SUAVE)
