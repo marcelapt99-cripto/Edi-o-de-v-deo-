@@ -14,3 +14,4 @@
 - Tirado: pausas >0,25s; "que chegou, lembra, que eu mostrei na base"; "o gel de limpeza" repetido; "Gostei bastante" duplicado; "veio esse, esse não"; "já avisou vocês, é"; "muito" gaguejado; "né"/"enfim"; "esse hidratante" repetido; "mas ele é um hidratante, ó, não sei se vocês vão conseguir ver"; "Ele é um gelzinho" repetido; "Mas enfim"; "Amiga, amiga!" no fim.
 - Status: corte.mp4 enviado, aguardando aprovação 1. Sugerir versão curta (30-45s) depois.
 - Ajuste 1 pedido: começo inteiro (0 a 6,9s, ela tirando o produto da câmera = gancho visual) e final com "amei, amei, amei" (até o fim). Corte agora 1:20 (79,7s). Enviado.
+- APROVAÇÃO 1 (corte) ok em 2026-12-03. Passo 4 enviado: ganchos 1 "Spoiler: já pedi esse kit pra mim" (recomendado) / 2 "Skin care sem cheiro de nada"; etiquetas de produto 0:14 gel de limpeza, 0:21 sérum, 0:37 hidratante; pílula laranja de 1:01 até o fim. Aguardando aprovação 2.
