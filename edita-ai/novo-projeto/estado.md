@@ -8,3 +8,8 @@
 - Proposta (exemplo_estilo.png, aguardando ok):
   Modelo 1 (falando): gancho pequeno branco com sombra no alto (Montserrat 600 ~52), legenda Clean em Montserrat 600 ~58 branca, palavra falada rosé #F7C6CF, leve, zoom nos cortes, pílula laranja #FF7A00 "Link no carrinho laranja 🛒" no fim.
   Modelo 2 (produto + música): título Montserrat 700 + palavra em Great Vibes + linha pequena, brilhinhos ✦, mesma pílula no fim, sem legenda.
+
+## v1 · Kit skin care (amostras), ela falando (2026-12-03)
+- Original 1:44, 1080x1920 SDR (HEVC ~42fps) via Drive. Corte: 1:16 (75,8s), 43 trechos.
+- Tirado: pausas >0,25s; "que chegou, lembra, que eu mostrei na base"; "o gel de limpeza" repetido; "Gostei bastante" duplicado; "veio esse, esse não"; "já avisou vocês, é"; "muito" gaguejado; "né"/"enfim"; "esse hidratante" repetido; "mas ele é um hidratante, ó, não sei se vocês vão conseguir ver"; "Ele é um gelzinho" repetido; "Mas enfim"; "Amiga, amiga!" no fim.
+- Status: corte.mp4 enviado, aguardando aprovação 1. Sugerir versão curta (30-45s) depois.
