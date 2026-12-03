@@ -1,14 +1,39 @@
 {
- "gancho": {"linhas": ["*Spoiler:* já pedi", "esse kit pra mim"], "t0": 0.3, "t1": 3.2, "y": 330},
- "etiquetas": [
-   {"texto": "Gel de limpeza", "t0": 14.6, "t1": 17.6},
-   {"texto": "Sérum", "t0": 21.0, "t1": 24.0},
-   {"texto": "Hidratante", "t0": 37.6, "t1": 40.6}
- ],
+ "gancho": {
+  "linhas": [
+   "*Spoiler:* já pedi",
+   "esse kit pra mim"
+  ],
+  "t0": 0,
+  "t1": 0,
+  "y": 330
+ },
+ "etiquetas": [],
  "etiqueta_y": 330,
- "chamada": {"texto": "Link no carrinho laranja", "t0": 60.7, "y": 1285},
+ "chamada": {
+  "texto": "Link no carrinho laranja",
+  "t0": 99999,
+  "y": 1285
+ },
  "legenda_y": 1450,
- "zoom_centro": [540, 760],
- "trocas": {"pediu": "pedi", "vício": "viço", "serum": "sérum", "inite,": "rinite,", "amacinhas": "amostrinhas", "É...": "", "É,": ""},
- "remover": []
+ "zoom_centro": [
+  540,
+  760
+ ],
+ "trocas": {
+  "pediu": "pedi",
+  "vício": "viço",
+  "serum": "sérum",
+  "inite,": "rinite,",
+  "amacinhas": "amostrinhas",
+  "É...": "",
+  "É,": ""
+ },
+ "remover": [],
+ "sem_legenda": [
+  [
+   0,
+   99999
+  ]
+ ]
 }
