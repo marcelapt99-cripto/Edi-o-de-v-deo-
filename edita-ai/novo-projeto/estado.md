@@ -13,3 +13,4 @@
 - Original 1:44, 1080x1920 SDR (HEVC ~42fps) via Drive. Corte: 1:16 (75,8s), 43 trechos.
 - Tirado: pausas >0,25s; "que chegou, lembra, que eu mostrei na base"; "o gel de limpeza" repetido; "Gostei bastante" duplicado; "veio esse, esse não"; "já avisou vocês, é"; "muito" gaguejado; "né"/"enfim"; "esse hidratante" repetido; "mas ele é um hidratante, ó, não sei se vocês vão conseguir ver"; "Ele é um gelzinho" repetido; "Mas enfim"; "Amiga, amiga!" no fim.
 - Status: corte.mp4 enviado, aguardando aprovação 1. Sugerir versão curta (30-45s) depois.
+- Ajuste 1 pedido: começo inteiro (0 a 6,9s, ela tirando o produto da câmera = gancho visual) e final com "amei, amei, amei" (até o fim). Corte agora 1:20 (79,7s). Enviado.
