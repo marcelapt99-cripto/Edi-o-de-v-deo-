@@ -25,3 +25,4 @@
 - Corte 0:55 (12 trechos, v2/trechos.txt): molha o rosto · mostra e despeja gel de limpeza · massageia · enxágua na pia · seca na toalha (vídeo 2) · mostra e despeja sérum · aplica · mostra hidratante e despeja · aplica · sorriso final.
 - Tirado: prender o cabelo, mexer na pia/abrir embalagens, enxágue longo, secar no vídeo 1, aplicações repetidas.
 - Som ambiente mantido com fades curtos. Status: corte enviado, aguardando aprovação.
+- Ajuste 1: produto só no momento de foco (gel 28,2-29,0 · sérum 25,45-26,1 · hidratante 75,5-76,55) e despejar só quando o produto já está caindo (gel 33,85-35,8 · sérum 31,25-32,0 · hidratante 84,3-86,3). Corte agora 0:40. Preferência: mostrar produto curto e só quando o produto cai.
