@@ -18,3 +18,10 @@
 - APROVAÇÃO 2: gancho 1 "Spoiler: já pedi esse kit pra mim". Ela pediu textos onde não atrapalhem, bem visíveis, cuidado com margens (TikTok). Layout: gancho/etiquetas no alto y~330 (acima da cabeça, sobre o sofá) em caixa escura translúcida; legenda y~1450 caixa escura 47%, palavra falada rosé; pílula laranja y~1285; tudo centrado x=500 (zona 60-940). Transcrição refeita com modelo medium (melhor). Amostra enviada (0-10s, 12,5-18,5s, 60,5-64s).
 - PREFERÊNCIA (2026-12-03): vídeo de indicação orgânica/indireta = SEM gancho escrito, SEM legenda, SEM etiqueta "Link no carrinho laranja" (e sem etiquetas de produto). Só cortes + zoom suave + volume. Ela avisa quando quiser algum desses elementos.
 - final.mp4 entregue (1:20, limpo) + final_celular.mp4 (versão mais leve).
+
+## v2 · Rotina skin care (2 vídeos juntos), sem fala (2026-12-04)
+- Video1.MOV 1:36 + Video2.MOV 1:58, 4K 30fps SDR, vertical (rotação). Sem fala, só som ambiente.
+- Pedido: juntar e deixar só mostrar produto, lavar o rosto e aplicar; rotina sem excessos.
+- Corte 0:55 (12 trechos, v2/trechos.txt): molha o rosto · mostra e despeja gel de limpeza · massageia · enxágua na pia · seca na toalha (vídeo 2) · mostra e despeja sérum · aplica · mostra hidratante e despeja · aplica · sorriso final.
+- Tirado: prender o cabelo, mexer na pia/abrir embalagens, enxágue longo, secar no vídeo 1, aplicações repetidas.
+- Som ambiente mantido com fades curtos. Status: corte enviado, aguardando aprovação.
