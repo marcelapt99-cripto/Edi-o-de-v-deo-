@@ -26,3 +26,4 @@
 - Tirado: prender o cabelo, mexer na pia/abrir embalagens, enxágue longo, secar no vídeo 1, aplicações repetidas.
 - Som ambiente mantido com fades curtos. Status: corte enviado, aguardando aprovação.
 - Ajuste 1: produto só no momento de foco (gel 28,2-29,0 · sérum 25,45-26,1 · hidratante 75,5-76,55) e despejar só quando o produto já está caindo (gel 33,85-35,8 · sérum 31,25-32,0 · hidratante 84,3-86,3). Corte agora 0:40. Preferência: mostrar produto curto e só quando o produto cai.
+- APROVADO em 2026-12-04. final.mp4 (0:40, H.264 CRF18 1080x1920 30fps, som ambiente suave -20 LUFS, sem texto) entregue.
