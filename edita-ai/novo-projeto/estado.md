@@ -31,3 +31,8 @@
 ## v3 · Recebido + ASMR, creme Butt Pump (2026-12-05)
 - Video1.MOV 1:20 (sacola 0-2, pote 3-15, abre tampa 15-17, tira lacre 18-37, mostra creme 33-41, pega com o dedo 38-42/51-54, passa no braço 55-79). Voz de criança "Mãe!" ao fundo ~64-73s. Video2.MOV 0:09 (pote na mão, tampa girando). 4K 30fps vertical, sem fala dela.
 - Aguardando inspiração do começo.
+- Referência (gravação de tela, v3/ref): começo com "rebobinar" — o vídeo inteiro passa de trás pra frente em ~1,5s e aí começa do início.
+- Corte 0:38,6 (v3/trechos.txt): sacola · pote parado (vídeo 2) · abre a tampa · tira o lacre · creme revelado · dedo no creme · textura nos dedos · passa no braço · braço com creme absorvido. Voz "Mãe!" evitada.
+- Efeito: 45 quadros do corte de trás pra frente em 1,5s (1 a cada 26), som = áudio do corte invertido e acelerado 25,7x + chiado rosa suave. Total 0:40.
+- Som ASMR: só sons reais, compressor leve + -16 LUFS. Sem texto (preferência orgânica). Perguntei se ela quer música por cima: sem resposta ainda.
+- Status: com_efeito.mp4 enviado, aguardando aprovação.
