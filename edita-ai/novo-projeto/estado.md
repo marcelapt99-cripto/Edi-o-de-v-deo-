@@ -38,3 +38,4 @@
 - Status: com_efeito.mp4 enviado, aguardando aprovação.
 - Ajuste 1: barulho de rebobinar sintetizado (zumbido subindo 500->1850Hz com tremido 28Hz + chiado mecânico + clique no início e "clac" no fim), v3/rebobinar.wav; e vários cortes curtos (14 trechos de 1,1-2,3s, estilo da rotina). Total 0:23. Preferência: recebido/ASMR = muitos cortes curtos, uma ação por corte.
 - Ajuste 2: som do rebobinar trocado pelo som da própria referência (0-1,56s da gravação de tela), v3/rebobinar_ref.wav.
+- Ajuste 3 (lista dela): tirados "lacre saindo", "dedo no creme", "pegando mais creme"; pote na mão agora vídeo 2 0-1,6; final com pote do vídeo 2 (7,6-9,3). Total 0:20. Som do rebobinar da referência mantido.
