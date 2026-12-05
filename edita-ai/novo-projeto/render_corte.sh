@@ -10,7 +10,7 @@ for k,(a,b) in enumerate(json.load(open(sys.argv[1]))):
 PY
 : > seg/v.txt; : > seg/a.txt
 while read k a d; do
-  ffmpeg -nostdin -v error -y -ss $a -i original.mov -t $d -an -vf fps=30 -c:v libx264 -crf 18 -preset medium -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 -threads 2 seg/v$k.mp4
+  ffmpeg -nostdin -v error -y -ss $a -i original.mov -t $d -an -vf scale=1080:1920:flags=lanczos,fps=30 -c:v libx264 -crf 18 -preset medium -pix_fmt yuv420p -color_primaries bt709 -color_trc bt709 -colorspace bt709 -threads 2 seg/v$k.mp4
   vd=$(ffprobe -v error -show_entries format=duration -of csv=p=0 seg/v$k.mp4)
   ffmpeg -nostdin -v error -y -ss $a -t $d -i original.mov -vn -af "afade=t=in:d=0.01,afade=t=out:st=$(python3 -c "print($d-0.01)"):d=0.01,apad,atrim=0:$vd" -ar 48000 -ac 2 seg/a$k.wav
   echo "file 'v$k.mp4'" >> seg/v.txt; echo "file 'a$k.wav'" >> seg/a.txt

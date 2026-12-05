@@ -43,3 +43,6 @@
 
 ## v4 · Vídeo falando (IMG_0492), igual ao v1 (2026-12-05)
 - Arquivo no Meu Drive (fora da pasta compartilhada), download bloqueado. Pedi para mover para a pasta ou compartilhar com link.
+- Vídeo movido e baixado: 2:27, 4K 30fps vertical. Creme gelado (menta, hidrata, não gruda). Fala com link do carrinho laranja no fim (falado, não escrito).
+- Corte 1:37 (51 trechos, v4/cortes.json + corte2.py, por tempo): tiradas pausas >0,25s; 1ª tentativa "normalmente cremes que prometem, como chama" (fica a 2ª); "e o que eu senti com ele também foi... corta essa parte, Claud. Errei."; "você consegue"; "logo depois, depois de alguns minutos"; 1º "eu compraria"; "eu não gosto de creme grudento" (repetia "pavor de creme grudento").
+- render_corte.sh agora escala para 1080x1920. Status: corte enviado, aguardando aprovação 1.
