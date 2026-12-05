@@ -27,3 +27,7 @@
 - Som ambiente mantido com fades curtos. Status: corte enviado, aguardando aprovação.
 - Ajuste 1: produto só no momento de foco (gel 28,2-29,0 · sérum 25,45-26,1 · hidratante 75,5-76,55) e despejar só quando o produto já está caindo (gel 33,85-35,8 · sérum 31,25-32,0 · hidratante 84,3-86,3). Corte agora 0:40. Preferência: mostrar produto curto e só quando o produto cai.
 - APROVADO em 2026-12-04. final.mp4 (0:40, H.264 CRF18 1080x1920 30fps, som ambiente suave -20 LUFS, sem texto) entregue.
+
+## v3 · Recebido + ASMR, creme Butt Pump (2026-12-05)
+- Video1.MOV 1:20 (sacola 0-2, pote 3-15, abre tampa 15-17, tira lacre 18-37, mostra creme 33-41, pega com o dedo 38-42/51-54, passa no braço 55-79). Voz de criança "Mãe!" ao fundo ~64-73s. Video2.MOV 0:09 (pote na mão, tampa girando). 4K 30fps vertical, sem fala dela.
+- Aguardando inspiração do começo.
