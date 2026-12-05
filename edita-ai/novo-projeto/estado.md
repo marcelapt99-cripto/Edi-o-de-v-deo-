@@ -37,3 +37,4 @@
 - Som ASMR: só sons reais, compressor leve + -16 LUFS. Sem texto (preferência orgânica). Perguntei se ela quer música por cima: sem resposta ainda.
 - Status: com_efeito.mp4 enviado, aguardando aprovação.
 - Ajuste 1: barulho de rebobinar sintetizado (zumbido subindo 500->1850Hz com tremido 28Hz + chiado mecânico + clique no início e "clac" no fim), v3/rebobinar.wav; e vários cortes curtos (14 trechos de 1,1-2,3s, estilo da rotina). Total 0:23. Preferência: recebido/ASMR = muitos cortes curtos, uma ação por corte.
+- Ajuste 2: som do rebobinar trocado pelo som da própria referência (0-1,56s da gravação de tela), v3/rebobinar_ref.wav.
