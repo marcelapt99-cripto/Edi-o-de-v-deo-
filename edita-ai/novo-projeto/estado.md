@@ -40,3 +40,6 @@
 - Ajuste 2: som do rebobinar trocado pelo som da própria referência (0-1,56s da gravação de tela), v3/rebobinar_ref.wav.
 - Ajuste 3 (lista dela): tirados "lacre saindo", "dedo no creme", "pegando mais creme"; pote na mão agora vídeo 2 0-1,6; final com pote do vídeo 2 (7,6-9,3). Total 0:20. Som do rebobinar da referência mantido.
 - Ajuste 4: som da referência cancelado (tem a voz da moça) -> volta o som de rebobinar criado (rebobinar.wav). final.mp4 (0:20, CRF18) entregue.
+
+## v4 · Vídeo falando (IMG_0492), igual ao v1 (2026-12-05)
+- Arquivo no Meu Drive (fora da pasta compartilhada), download bloqueado. Pedi para mover para a pasta ou compartilhar com link.
