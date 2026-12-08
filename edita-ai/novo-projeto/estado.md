@@ -53,3 +53,4 @@
 
 ## v5 · 2 vídeos falando juntos (IMG_0493 + IMG_0494), 2026-12-08
 - Pedido: juntar, cortar pausas/erros, MAS não cortar pausas curtas (estava picotado e artificial). Vídeos no Meu Drive, privados: pedi para mover para a pasta.
+- Neste vídeo: MANTER frases repetidas (ela pediu). Cortar só pausas longas e erros.
