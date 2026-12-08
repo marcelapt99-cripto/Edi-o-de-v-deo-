@@ -48,3 +48,4 @@
 - render_corte.sh agora escala para 1080x1920. Status: corte enviado, aguardando aprovação 1.
 - Ajuste 1: tiradas repetições de ideia: "mais firmeza"; "muito da hora mesmo"; "Ele deixa a pele muito gelada"; 2º "ele gela"; 2º "Eu achei muito da hora"; 2º "muito gelado"; "muita hora"; "eu compraria muito isso, trocaria pelo hidratante comum"; "ele hidrata mesmo"; "Eu substituí isso por um creme de corpo com certeza, então". Corte 1:22. Preferência: cortar também frases que repetem ideia já dita.
 - Ajuste 2: ela quis manter "eu compraria muito isso, trocaria pelo hidratante comum". Corte 1:25.
+- APROVADO em 2026-12-08. final.mp4 (1:25, zoom suave alternado centro 600,700, voz -14 LUFS, sem texto; 126 MB, fora do git) + final_celular.mp4 (77 MB, CRF21) entregue.

@@ -1,0 +1,39 @@
+{
+ "gancho": {
+  "linhas": [
+   "*Spoiler:* já pedi",
+   "esse kit pra mim"
+  ],
+  "t0": 0,
+  "t1": 0,
+  "y": 330
+ },
+ "etiquetas": [],
+ "etiqueta_y": 330,
+ "chamada": {
+  "texto": "Link no carrinho laranja",
+  "t0": 99999,
+  "y": 1285
+ },
+ "legenda_y": 1450,
+ "zoom_centro": [
+  600,
+  700
+ ],
+ "trocas": {
+  "pediu": "pedi",
+  "vício": "viço",
+  "serum": "sérum",
+  "inite,": "rinite,",
+  "amacinhas": "amostrinhas",
+  "É...": "",
+  "É,": ""
+ },
+ "remover": [],
+ "sem_legenda": [
+  [
+   0,
+   99999
+  ]
+ ]
+}
