@@ -66,3 +66,10 @@
 - 9 cortes curtos, uma ação por corte: abrindo o pacote → plástico bolha → produtos aparecendo → gel → sérum (depois da tremida) → hidratante (frente e girando) → amostrinhas → kit inteiro (final mais longo). ~20 s.
 - Som: mudo (só instrução dela no áudio). Ela coloca música no TikTok.
 - Aprovado. Final = corte.mp4 (CRF 18, máxima) enviado como final_v6.mp4.
+
+## v7 — cola de extensão de cílios: 1 vídeo longo → 3 vídeos
+- IMG_0523 (1:56). Todos abrem com "Essa cola" (0,95–2,45 s), pedido dela.
+- Vídeo A (sticker): "não me dá mais problema com sticker" + "única cola que faço um olho de cada vez".
+- Vídeo B (aderência): "gruda demais, que nem um ímã" + "menor emissão de fumaça, menos irritação".
+- Vídeo C (técnico): umidade/temperatura ampla (25%–75%) + secagem de meio a um segundo.
+- Descartados: as 2 tentativas erradas de "tempo de secagem" (ela pediu "cancela"), o "emitem..." incompleto e a parte cheirando a cola/câmera virada (~84–94 s).

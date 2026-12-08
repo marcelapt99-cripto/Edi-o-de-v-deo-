@@ -1,0 +1,3 @@
+original.mov 0.95 2.45
+original.mov 11.45 19.25
+original.mov 94.90 101.80
