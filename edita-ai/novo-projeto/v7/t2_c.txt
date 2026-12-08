@@ -1,0 +1,7 @@
+original.mov 1.085 2.375
+original.mov 22.524 27.820
+original.mov 33.786 37.116
+original.mov 37.235 38.800
+original.mov 39.030 39.699
+original.mov 69.131 70.765
+original.mov 70.960 76.294
