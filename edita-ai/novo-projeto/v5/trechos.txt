@@ -1,0 +1,10 @@
+parte1.mov 0.75 13.38
+parte1.mov 14.97 17.22
+parte1.mov 17.61 30.24
+parte1.mov 30.69 32.7
+parte1.mov 33.37 34.04
+parte1.mov 34.51 39.9
+parte1.mov 40.55 55.6
+parte1.mov 56.41 62.4
+parte1.mov 62.97 70.45
+parte2.mov 0.45 4.95

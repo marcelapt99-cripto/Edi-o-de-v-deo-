@@ -54,3 +54,9 @@
 ## v5 · 2 vídeos falando juntos (IMG_0493 + IMG_0494), 2026-12-08
 - Pedido: juntar, cortar pausas/erros, MAS não cortar pausas curtas (estava picotado e artificial). Vídeos no Meu Drive, privados: pedi para mover para a pasta.
 - Neste vídeo: MANTER frases repetidas (ela pediu). Cortar só pausas longas e erros.
+
+## v5 — recebidos do estúdio + espuma Soft Snow (2 vídeos juntos)
+- Partes: IMG_0493 (71 s) + IMG_0494 (5 s, fecho "vou deixar no carrinho laranja").
+- Pedido novo: cortar só pausas LONGAS (> 0,7 s, deixando ~0,35 s) — pausas curtas ficam, para não ficar picotado/artificial.
+- Frases repetidas: manter neste vídeo. "Mas é com qualquer espuma? Não, não pode ser" é pergunta retórica, fica.
+- Resultado: 10 trechos (9 cortes), ~68,6 s. Sem texto, sem zoom, só volume da voz.
