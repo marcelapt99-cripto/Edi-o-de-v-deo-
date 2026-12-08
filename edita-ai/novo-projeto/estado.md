@@ -75,3 +75,4 @@
 - Descartados: as 2 tentativas erradas de "tempo de secagem" (ela pediu "cancela"), o "emitem..." incompleto e a parte cheirando a cola/câmera virada (~84–94 s).
 - Correção 1 (v7): ELA NÃO QUER COR ALTERADA. O iPhone grava em HDR (HEVC 10-bit, HLG bt2020, Dolby Vision); converter para H.264 8-bit bt709 sem mapear desbotava a cor. Agora: juntar_hdr.sh → HEVC 10-bit HLG bt2020, tag hvc1 (cor igual ao original). Usar SEMPRE nos próximos.
 - Correção 2 (v7): cortes mais apertados — terminou a palavra, corta (apertar.py: toda pausa > 0,15 s, deixa 0,04 s depois e 0,03 s antes; fades de áudio 0,015 s).
+- Refeito: A 15,5 s, B 15,1 s, C 19,2 s, HEVC HDR, enviados em qualidade máxima.
