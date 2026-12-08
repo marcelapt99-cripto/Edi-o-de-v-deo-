@@ -60,3 +60,8 @@
 - Pedido novo: cortar só pausas LONGAS (> 0,7 s, deixando ~0,35 s) — pausas curtas ficam, para não ficar picotado/artificial.
 - Frases repetidas: manter neste vídeo. "Mas é com qualquer espuma? Não, não pode ser" é pergunta retórica, fica.
 - Resultado: 10 trechos (9 cortes), ~68,6 s. Sem texto, sem zoom, só volume da voz.
+
+## v6 — recebido kit skin care (gel, sérum, hidratante, amostras)
+- IMG_0507 (67 s). Ela narrou no vídeo as instruções de corte para mim (a voz NÃO entra no vídeo).
+- 9 cortes curtos, uma ação por corte: abrindo o pacote → plástico bolha → produtos aparecendo → gel → sérum (depois da tremida) → hidratante (frente e girando) → amostrinhas → kit inteiro (final mais longo). ~20 s.
+- Som: mudo (só instrução dela no áudio). Ela coloca música no TikTok.
