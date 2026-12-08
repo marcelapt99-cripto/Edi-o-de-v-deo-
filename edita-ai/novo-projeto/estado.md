@@ -50,3 +50,6 @@
 - Ajuste 2: ela quis manter "eu compraria muito isso, trocaria pelo hidratante comum". Corte 1:25.
 - APROVADO em 2026-12-08. final.mp4 (1:25, zoom suave alternado centro 600,700, voz -14 LUFS, sem texto; 126 MB, fora do git) + final_celular.mp4 (77 MB, CRF21) entregue.
 - Ajuste final: ela quer SEM ZOOM (parecer bem natural). final_celular.mp4 refeito do corte.mp4 sem zoom, só volume -14 LUFS. Preferência: vídeos falados orgânicos sem zoom nos cortes.
+
+## v5 · 2 vídeos falando juntos (IMG_0493 + IMG_0494), 2026-12-08
+- Pedido: juntar, cortar pausas/erros, MAS não cortar pausas curtas (estava picotado e artificial). Vídeos no Meu Drive, privados: pedi para mover para a pasta.
