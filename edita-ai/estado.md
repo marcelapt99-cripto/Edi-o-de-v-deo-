@@ -32,3 +32,6 @@
 - CTA pequena adicionada: 'Manda pro seu amigo secreto 😉' (dourado, Montserrat 30).
 - CTA trocada para 'Manda pro grupo do amigo secreto 😉' (ela notou que a pessoa não sabe quem é o amigo secreto).
 - CTA final (ideia dela): 'Já manda pro seu grupinho 😉'.
+
+## Cartão do brinde de fim de ano (2026-12-10)
+- Brinde: porta-óculos + Trento. Frase: "Um novo ano pede um novo olhar". 10% OFF no 1º agendamento de janeiro. A6 300dpi + PDF A4 com 4 cartões.
