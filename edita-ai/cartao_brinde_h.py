@@ -22,9 +22,10 @@ for t in corpo:
     if t: d.text((RX, y), t, font=f, fill=MARROM, anchor='lm')
     y += 60 if t else 36
 # vale discreto: só uma linha fina e um texto pequeno
-d.line((RX, 900, RX + 160, 900), fill=DOURADO, width=2)
-d.text((RX, 955), 'Seu presente: 10% OFF no seu', font=ms(600, 32), fill=DOURADO, anchor='lm')
-d.text((RX, 1002), 'primeiro agendamento de janeiro.', font=ms(600, 32), fill=DOURADO, anchor='lm')
+d.line((RX, 875, RX + 160, 875), fill=DOURADO, width=2)
+d.text((RX, 930), 'Seu presente: 10% OFF no seu', font=ms(600, 32), fill=DOURADO, anchor='lm')
+d.text((RX, 977), 'primeiro agendamento de janeiro.', font=ms(600, 32), fill=DOURADO, anchor='lm')
+d.text((RX, 1035), 'Válido até 31/01/2027.', font=ms(500, 28), fill=SUAVE, anchor='lm')
 im.save('/home/user/edita-ai/posts/cartao_brinde_horizontal.png', dpi=(300, 300))
 A4 = Image.new('RGB', (3508, 2480), (255, 255, 255))
 ox, oy = (3508 - 2 * W) // 2, 0
