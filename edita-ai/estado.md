@@ -35,3 +35,4 @@
 
 ## Cartão do brinde de fim de ano (2026-12-10)
 - Brinde: porta-óculos + Trento. Frase: "Um novo ano pede um novo olhar". 10% OFF no 1º agendamento de janeiro. A6 300dpi + PDF A4 com 4 cartões.
+- Pedidos dela: tirar 'Queriiida' (forçado), vale mais discreto (sem caixa, só linha fina + texto pequeno dourado), cartão HORIZONTAL. Feito: A6 deitado 2 colunas + PDF A4 deitada com 4.
