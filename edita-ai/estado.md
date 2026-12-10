@@ -37,3 +37,4 @@
 - Brinde: porta-óculos + Trento. Frase: "Um novo ano pede um novo olhar". 10% OFF no 1º agendamento de janeiro. A6 300dpi + PDF A4 com 4 cartões.
 - Pedidos dela: tirar 'Queriiida' (forçado), vale mais discreto (sem caixa, só linha fina + texto pequeno dourado), cartão HORIZONTAL. Feito: A6 deitado 2 colunas + PDF A4 deitada com 4.
 - Validade adicionada: 'Válido até 31/01/2027.'
+- Pediu menor: versão 10 x 7 cm (8 por A4). Arquivos cartao_brinde_10x7.png / _A4.pdf.
