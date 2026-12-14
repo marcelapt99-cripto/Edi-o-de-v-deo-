@@ -38,3 +38,9 @@
 - Pedidos dela: tirar 'Queriiida' (forçado), vale mais discreto (sem caixa, só linha fina + texto pequeno dourado), cartão HORIZONTAL. Feito: A6 deitado 2 colunas + PDF A4 deitada com 4.
 - Validade adicionada: 'Válido até 31/01/2027.'
 - Pediu menor: versão 10 x 7 cm (8 por A4). Arquivos cartao_brinde_10x7.png / _A4.pdf.
+
+## Padrão de edição de fotos - pele (2026-12-14)
+- Ela mandou 5 pares antes/depois (padrao_fotos/antes, padrao_fotos/depois_ref) como referência.
+- REGRA: cílios e sobrancelhas NÃO MEXER (pixels originais; verificado diferença 0). Padrão é só da PELE: cor/preset padronizado, pele uniforme, tirar manchas/imperfeições, "boa iluminação".
+- Alvo medido nas referências (pele, CIELAB): L~65, a~+10, b~+20 (pêssego quente).
+- Script: padrao_pele.py (python3 padrao_pele.py entrada.jpg saida.jpg). Teste v1 em padrao_fotos/teste/ - aguardando opinião dela.
