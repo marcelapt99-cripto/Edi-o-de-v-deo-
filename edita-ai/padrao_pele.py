@@ -99,27 +99,45 @@ def manchas(img, pele, exato, esc):
     return cv2.dilate(m, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (int(5 * esc) | 1,) * 2))
 
 
-def editar(img, forca=1.0):
+def gf(guia, src, r, eps):
+    return cv2.ximgproc.guidedFilter(guia, src, int(r), eps)
+
+
+def editar(img, forca=1.0, lado_min=1920):
+    # resolução de saída: pelo menos 1920 no lado maior (Stories/Reels), Lanczos
     h, w = img.shape[:2]
+    if max(h, w) < lado_min:
+        f = lado_min / max(h, w)
+        img = cv2.resize(img, (round(w * f), round(h * f)), interpolation=cv2.INTER_LANCZOS4)
+        h, w = img.shape[:2]
     esc = max(h, w) / 1600.0
     pele, semente = mascara_pele(img, esc)
     g = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
     _, exato = mascara_protegida(img, esc, np.median(g[semente]))
     exato_bin = (exato > 0.5).astype(np.uint8)
 
-    # 1) manchas/espinhas -> preenchidas com a pele do redor
+    # 1) espinhas/pontinhos -> preenchidos com a pele do redor
     sp = manchas(img, pele, exato_bin, esc)
     limpo = cv2.inpaint(img, sp, max(3, int(5 * esc)), cv2.INPAINT_TELEA)
 
-    # 2) uniformizar a pele com filtro que respeita bordas (sem halos)
+    # 2) pele: tom uniforme (manchado/vermelhidão some) + poros MAIS nítidos
     lab = cv2.cvtColor(limpo, cv2.COLOR_BGR2LAB).astype(np.float32)
-    d = max(5, int(15 * esc))
-    base = cv2.bilateralFilter(lab, d, 12, 8 * esc)          # tom uniforme, contornos mantidos
-    fino = lab - cv2.GaussianBlur(lab, (0, 0), 1.2 * esc)    # poros/textura fina
-    liso = base + fino * 0.7
-    liso[..., 1:] = cv2.bilateralFilter(lab, d * 2 + 1, 10, 16 * esc)[..., 1:]  # cor sem manchado
-    peso = (pele * (1 - exato) * 0.85 * forca)[..., None]
-    lab = lab * (1 - peso) + liso * peso
+    L = lab[..., 0]
+    base = gf(L, L, 22 * esc, 7.0 ** 2)               # forma do rosto/luz, bordas fortes mantidas
+    det = L - base
+    Ld = cv2.GaussianBlur(L, (0, 0), 0.6 * esc)        # tira ruído/JPEG antes de realçar
+    fino = Ld - cv2.GaussianBlur(L, (0, 0), 1.6 * esc)  # poros, textura
+    meio = det - fino                                   # manchado, irregularidade
+    # realça poros (detalhe escuro) sem criar pontinhos brilhantes
+    fino = np.clip(fino, -8, 8)
+    fino = np.where(fino < 0, fino * 1.6, fino * 0.9)
+    Lp = base + meio * 0.25 + fino
+    Ap = gf(L, lab[..., 1], 18 * esc, 6.0 ** 2)
+    Bp = gf(L, lab[..., 2], 18 * esc, 6.0 ** 2)
+    peso = pele * (1 - exato) * forca
+    lab[..., 0] = L * (1 - peso) + Lp * peso
+    lab[..., 1] = lab[..., 1] * (1 - peso * 0.8) + Ap * peso * 0.8
+    lab[..., 2] = lab[..., 2] * (1 - peso * 0.8) + Bp * peso * 0.8
 
     # 3) preset (medido nas referências): luz e cor da pele no alvo, imagem toda
     L, A, B = lab[..., 0] * 100 / 255, lab[..., 1] - 128, lab[..., 2] - 128
@@ -128,18 +146,21 @@ def editar(img, forca=1.0):
     claro = np.clip((L - 22) / 25, 0, 1)            # pretos (fios) ficam neutros
     L = L + float(np.clip(ALVO_L - mL, -10, 10)) * claro * forca
     pele_larga = cv2.GaussianBlur(pele, (0, 0), 20 * esc)
-    L = L + np.clip((ALVO_L - L) / 25, 0, 1) * claro * pele_larga * 5 * forca   # luz boa: abre sombras
-    L = L + (L - ALVO_L) * 0.08 * claro * forca     # um pouco de contraste (vida), fios fora
+    L = L + np.clip((ALVO_L - L) / 25, 0, 1) * claro * pele_larga * 4 * forca   # luz boa
+    L = L + (L - ALVO_L) * 0.10 * claro * forca     # contraste
     A = A + float(np.clip(ALVO_A - mA, -6, 9)) * claro * forca
     B = B + float(np.clip(ALVO_B - mB, -6, 7)) * claro * forca
     out = np.dstack([np.clip(L * 255 / 100, 0, 255), np.clip(A + 128, 0, 255), np.clip(B + 128, 0, 255)])
     out = cv2.cvtColor(out.astype(np.uint8), cv2.COLOR_LAB2BGR).astype(np.float32)
 
-    # 4) cílios e sobrancelhas: cada fio volta ao pixel ORIGINAL
+    # 4) cílios e sobrancelhas: pixel original + só um pouquinho de nitidez
+    #    (máscara de nitidez fina: mesmo formato, mesma quantidade de fios)
+    orig = img.astype(np.float32)
+    nitido = orig + (orig - cv2.GaussianBlur(orig, (0, 0), 1.0 * esc)) * 0.45
     Lorig = cv2.cvtColor(img, cv2.COLOR_BGR2LAB)[..., 0].astype(np.float32) * 100 / 255
     fio_px = np.clip((mL * 0.75 - Lorig) / 10, 0, 1) * exato
-    out = img * fio_px[..., None] + out * (1 - fio_px[..., None])
-    return np.clip(out + 0.5, 0, 255).astype(np.uint8), pele, fio_px, peso[..., 0]
+    out = nitido * fio_px[..., None] + out * (1 - fio_px[..., None])
+    return np.clip(out + 0.5, 0, 255).astype(np.uint8), pele, fio_px, peso
 
 
 def blur_mascarado(ch, m, s):
@@ -153,6 +174,8 @@ if __name__ == "__main__":
     sai = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith("--") else ent.rsplit(".", 1)[0] + "_editada.jpg"
     img = cv2.imread(ent)
     out, pele, prot, suave = editar(img)
+    if out.shape[:2] != img.shape[:2]:
+        img = cv2.resize(img, out.shape[1::-1], interpolation=cv2.INTER_LANCZOS4)
     cv2.imwrite(sai, out, [cv2.IMWRITE_JPEG_QUALITY, 97])
     if "--mascara" in sys.argv:
         vis = img.copy()
