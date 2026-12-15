@@ -46,3 +46,4 @@
 - Script: padrao_pele.py (python3 padrao_pele.py entrada.jpg saida.jpg).
 - v1 (pele alisada) REPROVADA: ela quer como as refs = bem NÍTIDA, poros visíveis, tom uniforme. Fios: pode deixar só um pouquinho mais nítidos (sem mudar formato/quantidade).
 - v2: filtro guiado p/ tom uniforme + realce de poros (sem pontinhos brilhantes) + saída 1920 no lado maior + nitidez leve nos fios. Enviada, aguardando opinião.
+- 2026-12-15: ela quer pele IGUAL às refs (textura/poros/brilho). Análise: pele das refs foi regenerada por app de IA (poros/sardas novos onde o original é borrado). Testados upscalers ONNX (nomos8k, clear_reality, real_esrgan_x2, lsdir) e textura sintética: não chegam perto. Perguntado qual app ela usa; proposta: ela passa pele no app, eu faço cor/fios originais/recorte. Fios: APROVADO o resultado v2 (pixels originais + nitidez leve).
