@@ -38,3 +38,7 @@
 - Pedidos dela: tirar 'Queriiida' (forçado), vale mais discreto (sem caixa, só linha fina + texto pequeno dourado), cartão HORIZONTAL. Feito: A6 deitado 2 colunas + PDF A4 deitada com 4.
 - Validade adicionada: 'Válido até 31/01/2027.'
 - Pediu menor: versão 10 x 7 cm (8 por A4). Arquivos cartao_brinde_10x7.png / _A4.pdf.
+
+## Reels "Você tá a isso aqui" (2026-12-15)
+- Ref: vídeo com mão do Grinch (personagem protegido) -> prévia só visual, não guardada. Mamãe Noel com a mão dela: não consegue gravar.
+- Feito: pinça dourada desenhada com gorrinho de Mamãe Noel fechando sobre foto do estúdio (desfocada), neve, frase em cartão claro. Aguardando opinião.
