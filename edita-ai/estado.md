@@ -49,3 +49,4 @@
 - 15/12/2026 — Ajuste: ela escreve sempre "studio" (nunca "estúdio"). Cristielli: mais de 20 visitas. Vídeo reenviado.
 - 15/12/2026 — Retrospectiva da Cristielli APROVADA. Molde aprovado; aguardando lista das próximas clientes.
 - 15/12/2026 — Nome corrigido: Cristielli (com i). Vídeo reenviado.
+- 15/12/2026 — Mariana: mais de 20 visitas, todos os meses, extensão de cílios, 2º lugar, desde 2025. Vídeo enviado.

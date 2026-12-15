@@ -9,6 +9,8 @@ os.makedirs(OUTR, exist_ok=True)
 CLIENTES = [
     dict(nome='Cristielli', visitas=20, mais_de=True, meses=list(range(12)),
          servico='extensão de cílios', ranking=1, desde=2024),
+    dict(nome='Mariana', visitas=20, mais_de=True, meses=list(range(12)),
+         servico='extensão de cílios', ranking=2, desde=2025),
 ]
 
 ESCURO = (38, 25, 19); CAFE = (62, 40, 29)
@@ -325,4 +327,6 @@ if __name__ == '__main__':
         for i, x in enumerate(ims): g.paste(x, ((i % 4) * 270, (i // 4) * 480))
         g.save(OUTR + 'previa.jpg', quality=90)
     else:
-        for c in CLIENTES: print(gerar(c))
+        so = os.environ.get('SO')
+        for c in CLIENTES:
+            if not so or c['nome'] == so: print(gerar(c))
