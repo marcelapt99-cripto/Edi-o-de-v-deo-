@@ -42,3 +42,5 @@
 ## Reels "Você tá a isso aqui" (2026-12-15)
 - Ref: vídeo com mão do Grinch (personagem protegido) -> prévia só visual, não guardada. Mamãe Noel com a mão dela: não consegue gravar.
 - Feito: pinça dourada desenhada com gorrinho de Mamãe Noel fechando sobre foto do estúdio (desfocada), neve, frase em cartão claro. Aguardando opinião.
+
+- 15/12/2026 — Mão do Grinch, versão realista (foto + vídeo 5s com efeito 3D): cor/luz ajustadas ao estúdio, fundo em modo retrato, sombra suave, mão entrando pelo canto de baixo, frase no alto à esquerda. Fica FORA do repositório (personagem de terceiros). Aguardando opinião.
