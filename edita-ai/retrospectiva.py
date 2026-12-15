@@ -11,6 +11,8 @@ CLIENTES = [
          servico='extensão de cílios', ranking=1, desde=2024),
     dict(nome='Mariana', visitas=20, mais_de=True, meses=list(range(12)),
          servico='extensão de cílios', ranking=2, desde=2025),
+    dict(nome='Glaucia', visitas=18, mais_de=True, meses=[m for m in range(12) if m != 2],
+         servico='extensão de cílios', ranking=3, desde=2024),
 ]
 
 ESCURO = (38, 25, 19); CAFE = (62, 40, 29)
@@ -99,8 +101,9 @@ def c_meses(c, t):
         else:
             d.rounded_rectangle(box, 38, outline=(200, 180, 165), width=2)
             d.text((x, y), m, font=f, fill=(170, 145, 130), anchor='mm')
-    if len(c['meses']) == 12:
-        p = ap(t, 2.9); put_zoom(im, (W / 2, 1150), 'Todos os meses!', pf(600, True, 76), DOURADO, p)
+    p = ap(t, 2.9)
+    frase = 'Todos os meses!' if len(c['meses']) == 12 else '%d de 12 meses!' % len(c['meses'])
+    put_zoom(im, (W / 2, 1150), frase, pf(600, True, 76), DOURADO, p)
     return im
 
 
