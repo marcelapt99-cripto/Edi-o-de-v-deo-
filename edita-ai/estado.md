@@ -52,3 +52,4 @@
 - 15/12/2026 — Mariana: mais de 20 visitas, todos os meses, extensão de cílios, 2º lugar, desde 2025. Vídeo enviado.
 - 15/12/2026 — Glaucia: mais de 18 visitas, todos os meses menos março ("11 de 12 meses!"), extensão de cílios, 3º lugar, desde 2024. Vídeo enviado.
 - 15/12/2026 — Glaucia: também não veio em maio ("10 de 12 meses!"). Vídeo reenviado.
+- 15/12/2026 — Lote 2 enviado: Júlia (4º, +12, sem ago/set), Larissa (5º, 9, set–dez, desde 2026), Mayra (6º, 8, ago–dez, desde 2026), Franciele (7º, 7, sem fev/mar/jun/out), Cristina (8º, 4, nov–dez), Debora (10º, 6, design com henna → ilustração de sobrancelha com mapeamento e henna). Frases dos meses: 12 = "Todos os meses!"; nova em 2026 e sem falhar = "Desde que chegou, todo mês!"; 9–11 = "N de 12 meses!"; menos = "Que venham mais em 2027!". Aguardando opinião.

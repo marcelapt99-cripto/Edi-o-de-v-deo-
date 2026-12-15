@@ -13,6 +13,18 @@ CLIENTES = [
          servico='extensão de cílios', ranking=2, desde=2025),
     dict(nome='Glaucia', visitas=18, mais_de=True, meses=[m for m in range(12) if m not in (2, 4)],
          servico='extensão de cílios', ranking=3, desde=2024),
+    dict(nome='Júlia', visitas=12, mais_de=True, meses=[m for m in range(12) if m not in (7, 8)],
+         servico='extensão de cílios', ranking=4, desde=2025),
+    dict(nome='Larissa', visitas=9, mais_de=False, meses=[8, 9, 10, 11],
+         servico='extensão de cílios', ranking=5, desde=2026),
+    dict(nome='Mayra', visitas=8, mais_de=False, meses=[7, 8, 9, 10, 11],
+         servico='extensão de cílios', ranking=6, desde=2026),
+    dict(nome='Franciele', visitas=7, mais_de=False, meses=[m for m in range(12) if m not in (1, 2, 5, 9)],
+         servico='extensão de cílios', ranking=7, desde=2024),
+    dict(nome='Cristina', visitas=4, mais_de=False, meses=[10, 11],
+         servico='extensão de cílios', ranking=8, desde=2024),
+    dict(nome='Debora', visitas=6, mais_de=False, meses=[3, 5, 7, 8, 9, 11],
+         servico='design com henna', ranking=10, desde=2024),
 ]
 
 ESCURO = (38, 25, 19); CAFE = (62, 40, 29)
@@ -102,8 +114,14 @@ def c_meses(c, t):
             d.rounded_rectangle(box, 38, outline=(200, 180, 165), width=2)
             d.text((x, y), m, font=f, fill=(170, 145, 130), anchor='mm')
     p = ap(t, 2.9)
-    frase = 'Todos os meses!' if len(c['meses']) == 12 else '%d de 12 meses!' % len(c['meses'])
-    put_zoom(im, (W / 2, 1150), frase, pf(600, True, 76), DOURADO, p)
+    ms_ = sorted(c['meses']); seguido = ms_ == list(range(ms_[0], 12))
+    if len(ms_) == 12: frase = 'Todos os meses!'
+    elif c['desde'] == 2026 and seguido: frase = 'Desde que chegou, todo mês!'
+    elif len(ms_) >= 9: frase = '%d de 12 meses!' % len(ms_)
+    else: frase = 'Que venham mais em 2027!'
+    sz = 76
+    while ImageDraw.Draw(im).textlength(frase, font=pf(600, True, sz)) > 900: sz -= 2
+    put_zoom(im, (W / 2, 1150), frase, pf(600, True, sz), DOURADO, p)
     return im
 
 
@@ -141,11 +159,67 @@ def olho_ext(im, cx, cy, s, t):
             estrela(d2, cx + ox, cy + oy, ss * q, DOURADO)
 
 
+def sobrancelha(im, cx, cy, s, t, henna=True):
+    """Olho fechado discreto + mapeamento dourado + sobrancelha preenchida (henna) e fios."""
+    l = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(l)
+    us = np.linspace(0, 1, 80); ey = cy + 0.25 * s
+    olhop = [(cx - s * 0.85 + 1.7 * s * u, ey + 0.26 * s * math.sin(math.pi * u)) for u in us]
+    d.line(olhop[:max(2, int(80 * min(1, t / 0.6)))], fill=MARROM + (255,), width=7, joint='curve')
+    if t > 0.4:
+        for j in range(14):
+            u = 0.1 + 0.8 * j / 13; x, y = olhop[int(u * 79)]
+            L = s * (0.07 + 0.05 * math.sin(math.pi * u)) * min(1, (t - 0.4) / 0.3)
+            d.line((x, y, x + (u - 0.5) * L * 1.2, y + L), fill=ESCURO + (255,), width=3)
+    # forma da sobrancelha (início, arco, cauda)
+    def borda(u, cima):
+        x = cx - s * 1.0 + 2.05 * s * u
+        arco = math.sin(math.pi * min(1, u / 0.72) * 0.5) if u < 0.72 else 1 - (u - 0.72) / 0.28 * 0.55
+        y = cy - 0.55 * s - 0.30 * s * arco
+        esp_ = s * (0.15 * (1 - u) ** 0.7 + 0.018) * (0.55 + 0.45 * sm(u / 0.09))
+        return (x, y - esp_ / 2) if cima else (x, y + esp_ / 2)
+    sup = [borda(u, True) for u in us]; inf = [borda(u, False) for u in us]
+    # mapeamento dourado
+    q = min(1, max(0, (t - 0.3) / 0.8))
+    if q > 0:
+        a0 = borda(0, False); a1 = borda(0.72, True); a2 = borda(1, True)
+        for (p0, p1) in [((cx - s * 0.62, ey + 0.1 * s), (a0[0], a0[1] - 0.5 * s)),
+                         ((cx - s * 0.62, ey + 0.1 * s), a1), ((cx - s * 0.62, ey + 0.1 * s), a2)]:
+            d.line((p0[0], p0[1], p0[0] + (p1[0] - p0[0]) * q, p0[1] + (p1[1] - p0[1]) * q), fill=DOURADO + (150,), width=2)
+        for pt in [a0, a1, a2]:
+            d.ellipse((pt[0] - 7 * q, pt[1] - 7 * q, pt[0] + 7 * q, pt[1] + 7 * q), fill=DOURADO + (255,))
+    # contorno e preenchimento da esquerda para a direita
+    q = min(1, max(0, (t - 0.9) / 0.5))
+    if q > 0: d.line(sup + inf[::-1] + [sup[0]], fill=(120, 80, 60, int(200 * q)), width=3)
+    q = ease((t - 1.3) / 1.0)
+    if q > 0:
+        k = max(2, int(80 * q))
+        cor = (112, 72, 52, 200) if henna else (130, 95, 75, 150)
+        d.polygon(sup[:k] + inf[:k][::-1], fill=cor)
+    # fios por cima
+    q = (t - 1.6) / 1.0
+    if q > 0:
+        rs = np.random.default_rng(3)
+        for j in range(int(70 * min(1, q))):
+            u = rs.uniform(0.02, 0.98); a, b = borda(u, True), borda(u, False); f = rs.uniform(0.15, 0.95)
+            x, y = a[0], b[1] + (a[1] - b[1]) * f
+            ang = -1.25 + u * 1.0 + rs.normal(0, 0.12); L = s * rs.uniform(0.07, 0.12)
+            d.line((x, y, x + L * math.cos(ang), y + L * math.sin(ang)), fill=(70, 42, 30, 220), width=2)
+    im.alpha_composite(l)
+    if t > 2.4:
+        q = min(1, (t - 2.4) / 0.4); d2 = ImageDraw.Draw(im)
+        for (ox, oy, ss) in [(s * 1.2, -s * 0.9, 22), (-s * 1.15, -s * 0.4, 16), (s * 0.9, s * 0.5, 14)]:
+            estrela(d2, cx + ox, cy + oy, ss * q, DOURADO)
+
+
 def c_servico(c, t):
     im = grad((236, 216, 204), (222, 196, 182)); brilho(im, W / 2, 1060, 320, BR, 0.35)
     p = ap(t, 0.1); txt(im, (W / 2, 560), 'Seu serviço favorito foi', pf(500, s=58), MARROM, p, 20 * (1 - p))
     p = ap(t, 0.6, 0.7); txt(im, (W / 2, 670), c['servico'], pf(600, True, 86), DOURADO, p, 30 * (1 - p))
-    if t > 0.9: olho_ext(im, W / 2, 1060, 240, t - 0.9)
+    if t > 0.9:
+        if 'sobrancelha' in c['servico'] or 'design' in c['servico'] or 'brow' in c['servico']:
+            sobrancelha(im, W / 2, 1060, 240, t - 0.9, henna='henna' in c['servico'])
+        else:
+            olho_ext(im, W / 2, 1060, 240, t - 0.9)
     return im
 
 
@@ -165,7 +239,7 @@ def c_ranking(c, t):
     if t > 1.6:
         q = ease((t - 1.6) / 0.5); d = ImageDraw.Draw(im)
         for (ox, oy, ss) in [(-190, -110, 26), (200, -60, 20), (170, 150, 14), (-200, 120, 16)]:
-            estrela(d, W / 2 + ox, 880 + oy, ss * q, DOURADO)
+            estrela(d, W / 2 + ox * (1.45 if c['ranking'] >= 10 else 1), 880 + oy, ss * q, DOURADO)
     p = ap(t, 1.8); txt(im, (W / 2, 1100), 'colocação no ranking', pf(500, s=56), MARROM, p, 20 * (1 - p))
     txt(im, (W / 2, 1170), 'de clientes do ano', pf(500, s=56), MARROM, p, 20 * (1 - p))
     return im
@@ -295,8 +369,9 @@ def trilha(path, dur):
 
 def gerar(c):
     total = sum(d for _, d in CENAS); N = int(total * FPS)
-    nome = 'retrospectiva_' + c['nome'].lower().replace(' ', '_')
-    trilha(OUTR + 'trilha.wav', total)
+    import unicodedata
+    nome = 'retrospectiva_' + unicodedata.normalize('NFKD', c['nome'].lower()).encode('ascii', 'ignore').decode().replace(' ', '_')
+    trilha(OUTR + nome + '_trilha.wav', total)
     v = OUTR + nome + '_v.mp4'
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '%dx%d' % (W, H), '-r', str(FPS), '-i', '-',
                           '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv420p', v], stdin=subprocess.PIPE)
@@ -309,7 +384,7 @@ def gerar(c):
         if fn is c_ranking: sfx.append(('ding', acc + 1.1, -14))
         if fn is c_meses: sfx += [('tique', acc + 0.7 + j * 0.16, -24) for j in c['meses']]
         acc += du
-    ins = ['-i', OUTR + 'trilha.wav']; flt = []
+    ins = ['-i', OUTR + nome + '_trilha.wav']; flt = []
     for k, (kind, t, vol) in enumerate(sfx, start=2):
         ins += ['-i', '/home/user/edita-ai/v1/%s.wav' % kind]
         ms_ = int(max(0, t) * 1000)
