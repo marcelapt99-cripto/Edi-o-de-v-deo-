@@ -7,7 +7,7 @@ OUTR = '/home/user/edita-ai/retro/'
 os.makedirs(OUTR, exist_ok=True)
 
 CLIENTES = [
-    dict(nome='Cristielle', visitas=16, mais_de=True, meses=list(range(12)),
+    dict(nome='Cristielle', visitas=20, mais_de=True, meses=list(range(12)),
          servico='extensão de cílios', ranking=1, desde=2024),
 ]
 
@@ -57,7 +57,7 @@ def c_abertura(c, t):
     anel(im, 820, 330, DOURADO, ap(t, 0.6, 1))
     p = ap(t, 0.2); txt(im, (W / 2, 610), 'Sua retrospectiva', pf(500, s=78), BEGE, p, 30 * (1 - p))
     p = ap(t, 0.8, 0.7); put_zoom(im, (W / 2, 790), 'de 2026', pf(700, True, 150), DCLARO, p)
-    p = ap(t, 1.5); txt(im, (W / 2, 960), 'aqui no estúdio', pf(500, s=68), BEGE, p, 30 * (1 - p))
+    p = ap(t, 1.5); txt(im, (W / 2, 960), 'aqui no studio', pf(500, s=68), BEGE, p, 30 * (1 - p))
     p = ap(t, 2.1); txt(im, (W / 2, 1070), 'chegou.', pf(500, True, 64), DCLARO, p, 20 * (1 - p))
     return im
 
@@ -200,11 +200,11 @@ def c_cartao(c, t):
     d.rounded_rectangle((box[0] + 22, box[1] + 22, box[2] - 22, box[3] - 22), 28, outline=DCLARO + (255,), width=2)
     put(im, card, p)
     y = y0
-    itens = [('SEU 2026 NO ESTÚDIO', None), (None, c['nome']),
+    itens = [('SEU 2026 NO STUDIO', None), (None, c['nome']),
              ('VISITAS', ('mais de %d' % c['visitas']) if c['mais_de'] else str(c['visitas'])),
              ('SERVIÇO FAVORITO', c['servico'].capitalize()),
              ('RANKING', '%dª colocação' % c['ranking']), ('CLIENTE DESDE', str(c['desde']))]
-    txt(im, (W / 2, y + 100), esp('SEU 2026 NO ESTÚDIO'), ms(700, 24), DOURADO, ap(t, 0.5))
+    txt(im, (W / 2, y + 100), esp('SEU 2026 NO STUDIO'), ms(700, 24), DOURADO, ap(t, 0.5))
     pn = ap(t, 0.7); txt(im, (W / 2, y + 200), c['nome'], pf(600, True, 90), MARROM, pn, 15 * (1 - pn))
     if pn > 0: ImageDraw.Draw(im).line((W / 2 - 70 * pn, y + 285, W / 2 + 70 * pn, y + 285), fill=DCLARO, width=3)
     for k, (lab, val) in enumerate(itens[2:]):
