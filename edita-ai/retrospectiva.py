@@ -7,7 +7,7 @@ OUTR = '/home/user/edita-ai/retro/'
 os.makedirs(OUTR, exist_ok=True)
 
 CLIENTES = [
-    dict(nome='Cristielle', visitas=20, mais_de=True, meses=list(range(12)),
+    dict(nome='Cristielli', visitas=20, mais_de=True, meses=list(range(12)),
          servico='extensão de cílios', ranking=1, desde=2024),
 ]
 
