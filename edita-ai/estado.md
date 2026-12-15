@@ -62,3 +62,4 @@ Copiadas em logos/ (PNG transparente):
 - dourado_empilhado.png (símbolo em cima, nome embaixo)
 - dourado_horizontal_1linha.png e dourado_horizontal_2linhas.png
 Nome da marca nas logos: Marcela Pilegi Terence · Lash Designer.
+- 15/12/2026 — Logo: NÃO colocar nas retrospectivas já prontas (ficam como estão). Usar logo dourada só nas próximas edições.
