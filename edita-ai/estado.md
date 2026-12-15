@@ -47,3 +47,4 @@
 
 - 15/12/2026 — Retrospectiva 2026 por cliente (inspirada em vídeo estilo "Wrapped"). Molde em retrospectiva.py: abertura "Sua retrospectiva de 2026 aqui no estúdio chegou", visitas, meses, serviço favorito (olho com extensão crescendo), ranking, "Juntas desde", cartão-resumo, final "Que 2027 seja ainda mais lindo." + @materencelash. Sem tela de dia da semana (ela não tem o dado). Trilha própria (sem direitos). 1ª cliente: Cristielle (vídeo enviado, fica fora do repositório). Aguardando aprovação.
 - 15/12/2026 — Ajuste: ela escreve sempre "studio" (nunca "estúdio"). Cristielle: mais de 20 visitas. Vídeo reenviado.
+- 15/12/2026 — Retrospectiva da Cristielle APROVADA. Molde aprovado; aguardando lista das próximas clientes.
