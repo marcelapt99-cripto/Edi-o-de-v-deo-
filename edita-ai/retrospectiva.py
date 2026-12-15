@@ -11,7 +11,7 @@ CLIENTES = [
          servico='extensão de cílios', ranking=1, desde=2024),
     dict(nome='Mariana', visitas=20, mais_de=True, meses=list(range(12)),
          servico='extensão de cílios', ranking=2, desde=2025),
-    dict(nome='Glaucia', visitas=18, mais_de=True, meses=[m for m in range(12) if m != 2],
+    dict(nome='Glaucia', visitas=18, mais_de=True, meses=[m for m in range(12) if m not in (2, 4)],
          servico='extensão de cílios', ranking=3, desde=2024),
 ]
 

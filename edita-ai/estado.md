@@ -51,3 +51,4 @@
 - 15/12/2026 — Nome corrigido: Cristielli (com i). Vídeo reenviado.
 - 15/12/2026 — Mariana: mais de 20 visitas, todos os meses, extensão de cílios, 2º lugar, desde 2025. Vídeo enviado.
 - 15/12/2026 — Glaucia: mais de 18 visitas, todos os meses menos março ("11 de 12 meses!"), extensão de cílios, 3º lugar, desde 2024. Vídeo enviado.
+- 15/12/2026 — Glaucia: também não veio em maio ("10 de 12 meses!"). Vídeo reenviado.
