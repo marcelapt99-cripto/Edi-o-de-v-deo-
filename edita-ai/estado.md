@@ -63,3 +63,4 @@ Copiadas em logos/ (PNG transparente):
 - dourado_horizontal_1linha.png e dourado_horizontal_2linhas.png
 Nome da marca nas logos: Marcela Pilegi Terence · Lash Designer.
 - 15/12/2026 — Logo: NÃO colocar nas retrospectivas já prontas (ficam como estão). Usar logo dourada só nas próximas edições.
+- 15/12/2026 — Story "Semana do Natal": SEG 21 às 10h, TER 22 esgotado, QUA 23 às 13h; "Só restam 2 horários!" + CTA WhatsApp; 1º uso da logo dourada (símbolo) no rodapé. Aguardando opinião.
