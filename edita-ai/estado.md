@@ -65,3 +65,4 @@ Nome da marca nas logos: Marcela Pilegi Terence · Lash Designer.
 - 15/12/2026 — Logo: NÃO colocar nas retrospectivas já prontas (ficam como estão). Usar logo dourada só nas próximas edições.
 - 15/12/2026 — Story "Semana do Natal": SEG 21 às 10h, TER 22 esgotado, QUA 23 às 13h; "Só restam 2 horários!" + CTA WhatsApp; 1º uso da logo dourada (símbolo) no rodapé. Aguardando opinião.
 - 17/12/2026 — Story "Rolou uma desistência!": hoje, quinta 17/12, 14h; "Quem chamar primeiro, leva!" + WhatsApp; logo dourada no rodapé. Enviado.
+- 17/12/2026 — Ajuste: tirada a data em número; cartão agora "HORÁRIO LIVRE / Hoje / 14h". Reenviado.

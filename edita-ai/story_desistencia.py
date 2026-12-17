@@ -23,8 +23,8 @@ def story():
         d = ImageDraw.Draw(l)
         d.rounded_rectangle((X, Y, X + CW, Y + 80), 34, fill=DCLARO + (255,))
         d.rectangle((X, Y + 40, X + CW, Y + 80), fill=DCLARO + (255,))
-        d.text((X + CW / 2, Y + 42), 'HOJE · QUINTA', font=ms(700, 34), fill=MARROM, anchor='mm')
-        d.text((X + CW / 2, Y + 185), '17/12', font=pf(700, s=110), fill=MARROM, anchor='mm')
+        d.text((X + CW / 2, Y + 42), 'HORÁRIO LIVRE', font=ms(700, 34), fill=MARROM, anchor='mm')
+        d.text((X + CW / 2, Y + 180), 'Hoje', font=pf(700, True, 120), fill=MARROM, anchor='mm')
     C = layer(card)
     hora = layer(lambda d, l: (d.rounded_rectangle((X + 140, Y + 285, X + CW - 140, Y + 375), 45, fill=DOURADO + (255,)),
                                d.text((W / 2, Y + 330), '14h', font=ms(800, 54), fill=BR, anchor='mm')))
