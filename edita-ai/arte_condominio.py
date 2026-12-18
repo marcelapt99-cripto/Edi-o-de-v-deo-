@@ -4,11 +4,12 @@ exec(open('/home/user/edita-ai/scripts/stories.py').read())
 OUTP = '/home/user/edita-ai/posts/'
 WA, HA = 1080, 1350
 im = Image.new('RGBA', (WA, HA), FUNDO + (255,))
-# foto do studio no topo (sem mexer na cor), só recortada
-ph = Image.open('/home/user/edita-ai/grinch/estudio.jpg').convert('RGB')
-s = WA / ph.width; ph = ph.resize((WA, int(ph.height * s)), Image.LANCZOS)
-PH = 640; y0 = int(ph.height * 0.47)
-ph = ph.crop((0, y0, WA, y0 + PH)).convert('RGBA')
+# foto de trabalho (extensão de cílios) no topo
+ph = Image.open('/home/user/edita-ai/trabalhos/cilios_01.jpg').convert('RGB')
+# foto da cliente girada para os olhos ficarem retos, recortada nos olhos (cor original)
+ph = ph.rotate(-61, center=(780, 380), resample=Image.BICUBIC)
+PH = 640; cw = 690; ch = int(cw * PH / WA)
+ph = ph.crop((770 - cw // 2, 425 - ch // 2, 770 + cw // 2, 425 + ch // 2)).resize((WA, PH), Image.LANCZOS).convert('RGBA')
 im.alpha_composite(ph, (0, 0))
 # transição suave para o painel
 g = Image.new('RGBA', (WA, 120), FUNDO + (0,)); a = np.linspace(0, 255, 120).astype(np.uint8)

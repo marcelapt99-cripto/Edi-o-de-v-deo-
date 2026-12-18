@@ -68,3 +68,4 @@ Nome da marca nas logos: Marcela Pilegi Terence · Lash Designer.
 - 17/12/2026 — Ajuste: tirada a data em número; cartão agora "HORÁRIO LIVRE / Hoje / 14h". Reenviado.
 - 17/12/2026 — Preferência: em textos/legendas usar SEMPRE o coração ♥️ (nunca 💛). Texto do grupo de WhatsApp da desistência enviado.
 - 18/12/2026 — Arte (foto 1080x1350) para grupo de WhatsApp de mulheres do condomínio (não conhecem o trabalho): foto do studio + "Vagou um horário! Amanhã, sábado, às 14h" + serviços + logo dourada horizontal. Texto de apresentação junto. Enviado.
+- 18/12/2026 — Arte do condomínio refeita com foto de trabalho (extensão de cílios), recortada nos olhos, cor original. A arte e a foto da cliente ficam fora do repositório (rosto de cliente). Reenviada.
