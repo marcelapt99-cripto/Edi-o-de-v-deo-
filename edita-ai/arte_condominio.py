@@ -1,4 +1,4 @@
-"""Arte para grupo de WhatsApp (público que não conhece o trabalho): vaga amanhã 14h."""
+"""Arte para grupo de WhatsApp (público que não conhece o trabalho): vaga segunda 10h."""
 import sys; sys.argv = ['x']
 exec(open('/home/user/edita-ai/scripts/stories.py').read())
 OUTP = '/home/user/edita-ai/posts/'
@@ -22,8 +22,8 @@ sh = Image.new('RGBA', (WA, HA), (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_recta
 im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(12))); d = ImageDraw.Draw(im)
 d.rounded_rectangle(sb, 45, fill=DOURADO)
 d.text((WA / 2, (sb[1] + sb[3]) / 2), 'VAGOU UM HORÁRIO!', font=ms(800, 36), fill=BR, anchor='mm')
-d.text((WA / 2, 770), 'Amanhã, sábado', font=pf(700, s=78), fill=MARROM, anchor='mm')
-d.text((WA / 2, 870), 'às 14h', font=pf(700, True, 92), fill=DOURADO, anchor='mm')
+d.text((WA / 2, 770), 'Segunda-feira', font=pf(700, s=78), fill=MARROM, anchor='mm')
+d.text((WA / 2, 870), 'às 10h', font=pf(700, True, 92), fill=DOURADO, anchor='mm')
 d.line((WA / 2 - 120, 945, WA / 2 + 120, 945), fill=DCLARO, width=3)
 d.text((WA / 2, 1000), 'Extensão de cílios · Lash lifting', font=ms(600, 34), fill=SUAVE, anchor='mm')
 d.text((WA / 2, 1050), 'Sobrancelhas · Brow lamination', font=ms(600, 34), fill=SUAVE, anchor='mm')
