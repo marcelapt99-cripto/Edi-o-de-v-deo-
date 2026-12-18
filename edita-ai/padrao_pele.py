@@ -90,7 +90,8 @@ def manchas(img, pele, exato, esc):
     L, A = lab[..., 0].astype(np.int16), lab[..., 1].astype(np.int16)
     Lm = cv2.medianBlur(lab[..., 0], k).astype(np.int16)
     Am = cv2.medianBlur(lab[..., 1], k).astype(np.int16)
-    m = (((A - Am) > 5) | ((Lm - L) > 14)) & (pele > 0.6)
+    # só vermelhidão/espinha; pintas (escuras) e sardas ficam - são da pessoa
+    m = ((A - Am) > 5) & ((Lm - L) < 12) & (pele > 0.6)
     m &= cv2.dilate(exato, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (int(25 * esc) | 1,) * 2)) == 0
     n, lb, st, _ = cv2.connectedComponentsWithStats(m.astype(np.uint8), 8)
     keep = (st[:, cv2.CC_STAT_AREA] <= int(500 * esc * esc)) & (st[:, cv2.CC_STAT_AREA] >= 3)
@@ -101,6 +102,23 @@ def manchas(img, pele, exato, esc):
 
 def gf(guia, src, r, eps):
     return cv2.ximgproc.guidedFilter(guia, src, int(r), eps)
+
+
+def mascara_rosto(exato_bin, h, w):
+    """Área do rosto a partir dos olhos/sobrancelhas: retoque só aqui
+    (tatuagens, pintas do corpo, colo e braços ficam como estão)."""
+    n, lb, st, cen = cv2.connectedComponentsWithStats(exato_bin, 8)
+    if n < 3:
+        return np.ones((h, w), np.float32)
+    ordem = 1 + np.argsort(st[1:, cv2.CC_STAT_AREA])[::-1]
+    c1, c2 = cen[ordem[0]], cen[ordem[1]]
+    d = np.hypot(*(c1 - c2))
+    if d < 0.08 * max(h, w):          # um olho só (close): sem limite
+        return np.ones((h, w), np.float32)
+    c = (c1 + c2) / 2
+    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+    r = np.hypot(xx - c[0], yy - c[1]) / (1.35 * d)
+    return np.clip((1.15 - r) / 0.3, 0, 1).astype(np.float32)
 
 
 def editar(img, forca=1.0, lado_min=1920):
@@ -134,7 +152,7 @@ def editar(img, forca=1.0, lado_min=1920):
     Lp = base + meio * 0.25 + fino
     Ap = gf(L, lab[..., 1], 18 * esc, 6.0 ** 2)
     Bp = gf(L, lab[..., 2], 18 * esc, 6.0 ** 2)
-    peso = pele * (1 - exato) * forca
+    peso = pele * (1 - exato) * forca * mascara_rosto(exato_bin, h, w)
     lab[..., 0] = L * (1 - peso) + Lp * peso
     lab[..., 1] = lab[..., 1] * (1 - peso * 0.8) + Ap * peso * 0.8
     lab[..., 2] = lab[..., 2] * (1 - peso * 0.8) + Bp * peso * 0.8

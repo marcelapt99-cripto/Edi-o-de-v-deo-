@@ -48,3 +48,8 @@
 - v2: filtro guiado p/ tom uniforme + realce de poros (sem pontinhos brilhantes) + saída 1920 no lado maior + nitidez leve nos fios. Enviada, aguardando opinião.
 - 2026-12-15: ela quer pele IGUAL às refs (textura/poros/brilho). Análise: pele das refs foi regenerada por app de IA (poros/sardas novos onde o original é borrado). Testados upscalers ONNX (nomos8k, clear_reality, real_esrgan_x2, lsdir) e textura sintética: não chegam perto. Perguntado qual app ela usa; proposta: ela passa pele no app, eu faço cor/fios originais/recorte. Fios: APROVADO o resultado v2 (pixels originais + nitidez leve).
 - Ela usou o CHATGPT nas edições. Combinado (2026-12-15): pele = versão do ChatGPT; cílios/sobrancelhas/olhos = foto original (nitidez leve). Script combinar_pele_chatgpt.py (alinha SIFT + fluxo óptico, pele do ChatGPT encaixada na geometria real). Foto 1 pronta em padrao_fotos/final/1.jpg (941x1672). APROVADA ("por enquanto está ótimo") - fluxo padrão: ela manda original + versão do ChatGPT, eu combino; ajustes finos a cada foto.
+
+## Fotos 18/12 (IMG_0512, IMG_0513) - edita-ai/fotos/2026-12-18/
+- Ela mandou só as originais (sem versão do ChatGPT) -> apliquei padrao_pele.py (v2).
+- Correção no padrão: retoque só no ROSTO (tatuagem do ombro estava sumindo) e só tira vermelhidão/espinha; pintas e sardas ficam (são da pessoa).
+- Enviadas; avisado que com a versão do ChatGPT dá pra fazer a combinação aprovada.
