@@ -60,7 +60,11 @@ def combinar(orig_path, ref_path, out_path, debug=None):
         return num / np.maximum(den, 1e-3)
     sg = 10 * esc
     corr = bm(r, sg) - bm(o, sg)                    # diferença de cor/luz da pele, suave
-    o_corr = o + corr * claro[..., None]            # fios escuros quase não mudam
+    # cor/luz da pele da ref aplicada por GANHO (multiplica): pele das pálpebras/olheira
+    # chega no tom da ref, fios escuros quase não mudam
+    ganho = (bm(r, sg) + 4) / (bm(o, sg) + 4)
+    ganho = np.clip(ganho, 0.6, 1.8)
+    o_corr = o * ganho
     # fios: nitidez leve (aprovada), mesmo formato
     nit = o + (o - cv2.GaussianBlur(o, (0, 0), 1.0 * esc)) * 0.45
     fio_px = np.clip((np.median(Lo[semente]) * 0.75 - Lo) / 25, 0, 1) * ex
