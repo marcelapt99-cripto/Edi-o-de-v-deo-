@@ -57,3 +57,4 @@
 - 18/12: ela pediu contraste dos fios 'beeem pouquinho' -> opção --contraste-fios (teste 0.12) em IMG_0512_final_fios_contraste.jpg, aguardando opinião. Versão aprovada antes = sem contraste extra.
 - 18/12: teste 3 níveis de contraste dos fios: 0 / 0.12 / 0.22 (comparar_0512_contraste_fios_3.jpg). Aguardando escolha.
 - 18/12: ela não viu diferença entre os níveis e tem receio de modificar muito. Zoom 0/22/40/60% (comparar_0512_contraste_fios_niveis.jpg): mesmo 60% é sutil (cílios já quase pretos). Notado: cílios com tom azulado/verde-azulado da luz da foto original.
+- 18/12 APROVADO por ela: contraste dos fios 'um pouquinho' (0.12) e TIRAR o azulado. Causa do azulado: fios acinzentados (ganho de cor clareava os fios + luz fria). Script agora: ganho só na pele, fios escuros sem cor -> preto levemente quente. Padrão default do combinar_pele_chatgpt.py. Final: IMG_0512_FINAL_v2.jpg

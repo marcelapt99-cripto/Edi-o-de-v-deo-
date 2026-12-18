@@ -4,7 +4,7 @@ import sys, cv2, numpy as np
 sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 import padrao_pele as P
 
-def combinar(orig_path, ref_path, out_path, debug=None, contraste_fios=0.0):
+def combinar(orig_path, ref_path, out_path, debug=None, contraste_fios=0.12, tirar_azulado=True):
     d = cv2.imread(ref_path)                      # pele (ChatGPT)
     a = cv2.imread(orig_path)
     a = cv2.resize(a, d.shape[1::-1], interpolation=cv2.INTER_LANCZOS4)   # mesma resolução da ref
@@ -64,16 +64,35 @@ def combinar(orig_path, ref_path, out_path, debug=None, contraste_fios=0.0):
     # chega no tom da ref, fios escuros quase não mudam
     ganho = (bm(r, sg) + 4) / (bm(o, sg) + 4)
     ganho = np.clip(ganho, 0.6, 1.8)
-    o_corr = o * ganho
+    o_corr = o * (1 + (ganho - 1) * claro[..., None])   # ganho só na pele: fio não clareia/acinzenta
     # fios: nitidez leve (aprovada), mesmo formato
     nit = o + (o - cv2.GaussianBlur(o, (0, 0), 1.0 * esc)) * 0.45
     if contraste_fios:
         # contraste dos fios: escurece o fio em relação à pele ao redor (mesmo formato)
         viz = cv2.GaussianBlur(o_corr, (0, 0), 6 * esc)
         nit = viz + (nit - viz) * (1 + contraste_fios)
+    if tirar_azulado:
+        # tira o tom azulado da luz: fio fica preto/neutro, mesma luminosidade e formato
+        labn = cv2.cvtColor(np.clip(nit, 0, 255).astype(np.uint8), cv2.COLOR_BGR2LAB).astype(np.float32)
+        labn[..., 1] = 128 + (labn[..., 1] - 128) * 0.15
+        labn[..., 2] = 128 + (labn[..., 2] - 128) * 0.15 + 1.5   # levíssimo quente, preto natural
+        nit = cv2.cvtColor(np.clip(labn, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR).astype(np.float32)
     fio_px = np.clip((np.median(Lo[semente]) * 0.75 - Lo) / 25, 0, 1) * ex
     dentro = o_corr * (1 - fio_px[..., None]) + nit * fio_px[..., None]
     out = r * (1 - zona_s[..., None]) + dentro * zona_s[..., None]
+    if tirar_azulado:
+        # fios acinzentados/azulados -> preto natural levemente quente
+        # (só pixels escuros e sem cor perto dos olhos; íris colorida e pele não entram)
+        labo = cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_BGR2LAB).astype(np.float32)
+        Lq, aq, bq = labo[..., 0] * 100 / 255, labo[..., 1] - 128, labo[..., 2] - 128
+        med = np.median(Lo[semente]) * 100 / 255
+        escuro = np.clip((med * 0.7 - Lq) / 12, 0, 1)
+        sem_cor = np.clip((12 - np.hypot(aq, bq)) / 6, 0, 1)
+        wq = escuro * sem_cor * zona_s
+        labo[..., 1] = 128 + aq * (1 - wq) + 1.5 * wq
+        labo[..., 2] = 128 + bq * (1 - wq) + 4.0 * wq
+        labo[..., 0] = labo[..., 0] * (1 - 0.2 * wq)           # cinza da luz -> preto
+        out = cv2.cvtColor(np.clip(labo, 0, 255).astype(np.uint8), cv2.COLOR_LAB2BGR).astype(np.float32)
     sel = (peso_pele > 0) & (pele > 0.5)
     glob = (r[sel] - o[sel]).mean(0) if sel.any() else 0
     out = out * valido_s[..., None] + (o + glob * claro[..., None]) * (1 - valido_s[..., None])
@@ -87,6 +106,7 @@ if __name__ == '__main__':
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument('original'); ap.add_argument('chatgpt'); ap.add_argument('saida')
-    ap.add_argument('--contraste-fios', type=float, default=0.0, help='ex.: 0.12 = um pouquinho')
+    ap.add_argument('--contraste-fios', type=float, default=0.12, help='aprovado: 0.12 (um pouquinho)')
+    ap.add_argument('--manter-azulado', action='store_true')
     ar = ap.parse_args()
-    combinar(ar.original, ar.chatgpt, ar.saida, contraste_fios=ar.contraste_fios)
+    combinar(ar.original, ar.chatgpt, ar.saida, contraste_fios=ar.contraste_fios, tirar_azulado=not ar.manter_azulado)
