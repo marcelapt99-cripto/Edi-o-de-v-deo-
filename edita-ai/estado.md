@@ -56,3 +56,4 @@
 - IMG_0512: ela mandou a versão do ChatGPT -> combinada (IMG_0512_final.jpg, 1672x941). ChatGPT tinha dado zoom/mudado o enquadramento; mantive o enquadramento ORIGINAL. Ajuste no script: cor da região dos olhos casada por ganho (antes ficava mancha cinza em volta dos olhos).
 - 18/12: ela pediu contraste dos fios 'beeem pouquinho' -> opção --contraste-fios (teste 0.12) em IMG_0512_final_fios_contraste.jpg, aguardando opinião. Versão aprovada antes = sem contraste extra.
 - 18/12: teste 3 níveis de contraste dos fios: 0 / 0.12 / 0.22 (comparar_0512_contraste_fios_3.jpg). Aguardando escolha.
+- 18/12: ela não viu diferença entre os níveis e tem receio de modificar muito. Zoom 0/22/40/60% (comparar_0512_contraste_fios_niveis.jpg): mesmo 60% é sutil (cílios já quase pretos). Notado: cílios com tom azulado/verde-azulado da luz da foto original.
