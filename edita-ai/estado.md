@@ -54,3 +54,4 @@
 - Correção no padrão: retoque só no ROSTO (tatuagem do ombro estava sumindo) e só tira vermelhidão/espinha; pintas e sardas ficam (são da pessoa).
 - Enviadas; avisado que com a versão do ChatGPT dá pra fazer a combinação aprovada.
 - IMG_0512: ela mandou a versão do ChatGPT -> combinada (IMG_0512_final.jpg, 1672x941). ChatGPT tinha dado zoom/mudado o enquadramento; mantive o enquadramento ORIGINAL. Ajuste no script: cor da região dos olhos casada por ganho (antes ficava mancha cinza em volta dos olhos).
+- 18/12: ela pediu contraste dos fios 'beeem pouquinho' -> opção --contraste-fios (teste 0.12) em IMG_0512_final_fios_contraste.jpg, aguardando opinião. Versão aprovada antes = sem contraste extra.

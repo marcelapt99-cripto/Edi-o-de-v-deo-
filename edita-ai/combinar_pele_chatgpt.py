@@ -4,7 +4,7 @@ import sys, cv2, numpy as np
 sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 import padrao_pele as P
 
-def combinar(orig_path, ref_path, out_path, debug=None):
+def combinar(orig_path, ref_path, out_path, debug=None, contraste_fios=0.0):
     d = cv2.imread(ref_path)                      # pele (ChatGPT)
     a = cv2.imread(orig_path)
     a = cv2.resize(a, d.shape[1::-1], interpolation=cv2.INTER_LANCZOS4)   # mesma resolução da ref
@@ -67,6 +67,10 @@ def combinar(orig_path, ref_path, out_path, debug=None):
     o_corr = o * ganho
     # fios: nitidez leve (aprovada), mesmo formato
     nit = o + (o - cv2.GaussianBlur(o, (0, 0), 1.0 * esc)) * 0.45
+    if contraste_fios:
+        # contraste dos fios: escurece o fio em relação à pele ao redor (mesmo formato)
+        viz = cv2.GaussianBlur(o_corr, (0, 0), 6 * esc)
+        nit = viz + (nit - viz) * (1 + contraste_fios)
     fio_px = np.clip((np.median(Lo[semente]) * 0.75 - Lo) / 25, 0, 1) * ex
     dentro = o_corr * (1 - fio_px[..., None]) + nit * fio_px[..., None]
     out = r * (1 - zona_s[..., None]) + dentro * zona_s[..., None]
@@ -80,4 +84,9 @@ def combinar(orig_path, ref_path, out_path, debug=None):
     return out
 
 if __name__ == '__main__':
-    combinar(*sys.argv[1:4], debug=sys.argv[4] if len(sys.argv) > 4 else None)
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument('original'); ap.add_argument('chatgpt'); ap.add_argument('saida')
+    ap.add_argument('--contraste-fios', type=float, default=0.0, help='ex.: 0.12 = um pouquinho')
+    ar = ap.parse_args()
+    combinar(ar.original, ar.chatgpt, ar.saida, contraste_fios=ar.contraste_fios)
